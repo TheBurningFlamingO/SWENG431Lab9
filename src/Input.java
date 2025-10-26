@@ -84,15 +84,6 @@ public class Input {
     }
 
     private void sort_row(int[] row) {
-        //bubble sort
-        for (int i = 0; i < row.length - 1; i++) {
-            for (int j = i + 1; j < row.length; j++) {
-                if (row[i] > row[j]) {
-                    int temp = row[i];
-                    row[i] = row[j];
-                    row[j] = temp;
-                }
-            }
-        }
+        Quicksort.sort(row);
     }
 }
